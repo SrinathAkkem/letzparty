@@ -1,0 +1,165 @@
+# LetzParty - Git Ignore Rules
+
+# ============================================
+# Operating System Files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# ============================================
+# IDEs and Editors
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Frontend (React Native / Expo)
+# ============================================
+frontend/node_modules/
+frontend/.expo/
+frontend/.expo-shared/
+frontend/dist/
+frontend/npm-debug.*
+frontend/*.jks
+frontend/*.p8
+frontend/*.p12
+frontend/*.key
+frontend/*.mobileprovision
+frontend/*.orig.*
+frontend/web-build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ============================================
+# Backend (Python / FastAPI)
+# ============================================
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/*.so
+backend/.Python
+backend/build/
+backend/develop-eggs/
+backend/dist/
+backend/downloads/
+backend/eggs/
+backend/.eggs/
+backend/lib/
+backend/lib64/
+backend/parts/
+backend/sdist/
+backend/var/
+backend/wheels/
+backend/pip-wheel-metadata/
+backend/share/python-wheels/
+backend/*.egg-info/
+backend/.installed.cfg
+backend/*.egg
+backend/venv/
+backend/env/
+backend/ENV/
+backend/.venv
+backend/.env
+backend/.env.local
+backend/instance/
+backend/.webassets-cache
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/celerybeat-schedule
+backend/celerybeat.pid
+backend/*.log
+backend/*.pot
+
+# ============================================
+# Database
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# ============================================
+# Docker
+# ============================================
+**/.dockerignore
+
+# ============================================
+# Infrastructure
+# ============================================
+infrastructure/.terraform/
+infrastructure/*.tfstate
+infrastructure/*.tfstate.*
+infrastructure/.terraform.lock.hcl
+infrastructure/terraform.tfvars
+infrastructure/*.auto.tfvars
+
+# ============================================
+# Logs
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ============================================
+# Temporary files
+# ============================================
+*.tmp
+*.temp
+*.cache
+tmp/
+temp/
+
+# ============================================
+# Environment variables (NEVER commit these)
+# ============================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ============================================
+# Keep example files
+# ============================================
+!.env.example
+!backend/.env.example
+
+# ============================================
+# Build artifacts
+# ============================================
+build/
+dist/
+*.tgz
+
+# ============================================
+# Testing
+# ============================================
+coverage/
+.nyc_output/
+
+# ============================================
+# Package manager locks (keep these)
+# ============================================
+# Uncomment below if you want to ignore lock files
+# frontend/package-lock.json
+# frontend/yarn.lock
+# backend/poetry.lock
